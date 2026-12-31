@@ -1,5 +1,6 @@
 # Credit Intelligence — Análise Comparativa de Score (Score Interno vs. Bureau)
-
+<p align="justify">
+  
 ## Apresentação e visão geral
 
 Aplicação interativa desenvolvida em **R e Shiny** (`credit_score_interno_bureau_profissional_2.R`) para comparar o desempenho de um score de crédito baseado em sinais internos de relacionamento com um score tradicional de bureau e com uma combinação híbrida entre ambos. O projeto utiliza uma base sintética de 2.500 clientes em um ambiente demonstrativo, sem dependência de dados externos ou bases proprietárias.
@@ -72,3 +73,6 @@ Fornecer uma interface analítica para explorar o ganho marginal de um modelo de
 
 
 * **Stack:** R, Shiny, `bslib`, `highcharter`, `dplyr`, `tidyr` e `tibble`.
+
+
+</p>
