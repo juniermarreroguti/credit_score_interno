@@ -5,13 +5,6 @@
 
 Aplicação interativa desenvolvida em **R e Shiny** (`credit_score_interno_bureau_profissional_2.R`) para comparar o desempenho de um score de crédito baseado em sinais internos de relacionamento com um score tradicional de bureau e com uma combinação híbrida entre ambos. O projeto utiliza uma base sintética de 2.500 clientes em um ambiente demonstrativo, sem dependência de dados externos ou bases proprietárias.
 
-## Problema de negócio abordado
-
-Decisões de crédito baseadas exclusivamente em scores externos de bureau podem apresentar ruído ou perda de sensibilidade em relação ao histórico real de relacionamento do cliente com a empresa. Na prática, isso tende a gerar dois efeitos indesejados: recusar clientes com bom comportamento interno (perda de receita/base ativa) ou aprovar perfis com sinais internos frágeis (exposição à inadimplência).
-
-## Objetivo da solução
-
-Fornecer uma interface analítica para explorar o ganho marginal de um modelo de score interno frente ao bureau tradicional, avaliar a separação entre adimplentes e inadimplentes e simular decisões individuais sob diferentes cortes e pesos de ponderação.
 
 ## Demonstração
 
@@ -20,6 +13,14 @@ Fornecer uma interface analítica para explorar o ganho marginal de um modelo de
 
 https://github.com/user-attachments/assets/fa631467-8f9f-4dff-b435-0da33da3f6b5
 
+
+## Problema de negócio abordado
+
+Decisões de crédito baseadas exclusivamente em scores externos de bureau podem apresentar ruído ou perda de sensibilidade em relação ao histórico real de relacionamento do cliente com a empresa. Na prática, isso tende a gerar dois efeitos indesejados: recusar clientes com bom comportamento interno (perda de receita/base ativa) ou aprovar perfis com sinais internos frágeis (exposição à inadimplência).
+
+## Objetivo da solução
+
+Fornecer uma interface analítica para explorar o ganho marginal de um modelo de score interno frente ao bureau tradicional, avaliar a separação entre adimplentes e inadimplentes e simular decisões individuais sob diferentes cortes e pesos de ponderação.
 
 
 ## Metodologia e abordagem analítica
