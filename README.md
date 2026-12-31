@@ -17,6 +17,11 @@ Fornecer uma interface analítica para explorar o ganho marginal de um modelo de
 
 ▶ Assistir ao vídeo de demonstração (MP4)
 
+
+https://github.com/user-attachments/assets/fa631467-8f9f-4dff-b435-0da33da3f6b5
+
+
+
 ## Metodologia e abordagem analítica
 
 * **Base sintética:** geração reprodutível (`set.seed(2026)`) de 2.500 registros (`CL-00001` a `CL-02500`) com variáveis latentes de risco, sinais de relacionamento (`tempo_casa_meses`, `freq_compras_6m`, `ticket_medio`, `atraso_interno_d`, `uso_app_pct`), `score_bureau` (escala 300–900) e indicador binário de inadimplência (`default_flag`).
